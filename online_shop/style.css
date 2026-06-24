@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: rgba(10, 241, 233, 0.458);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+
+.container {
+    width: 80%;
+    height: 100%;
+    border-radius: 20px;
+    margin-top: 70px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1.3);
+    background-color: white;
+
+
+}
+
+.header {
+    height: 80px;
+    width: 100%;
+    background-color: rgb(37, 186, 235);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+
+
+
+
+
+}
+
+.h1 {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+.nav-items {
+    color: aliceblue;
+    font-size: 18px;
+    text-decoration: none;
+
+
+}
+
+.nav-content {
+    width: 26%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.bx-menu {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+.text-content {
+    width: 50%;
+    height: 200px;
+    padding: 100px;
+}
+
+.img-content {
+    width: 50%;
+    height: 200px;
+    float: right;
+}
+
+.big-content {
+    height: 800px;
+    display: flex;
+    flex-direction: row;
+}
+
+.img {
+    width: 100%;
+
+}
+
+h1 {
+    color: rgb(37, 186, 235);
+    font-size: 70px;
+    font-weight: bold;
+}
+
+h2 {
+    color: rgb(37, 186, 235);
+    font-size: 80px;
+    font-weight: lighter;
+}
+
+p {
+    color: rgb(37, 186, 235);
+    font-size: 20px;
+
+}
+
+button {
+    background-color: rgb(37, 186, 235);
+    width: 36%;
+    height: 50px;
+    border-radius: 50px;
+    margin-top: 30px;
+}
+
+a {
+    font-size: 23px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+.grid {
+    border: 1px solid black;
+    height: 800px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-left: 100px;
+    padding-top: 55px;
+
+}
+
+.grid-element {
+    display: flex;
+    flex-direction: column;
+    height: 270px;
+    width: 250px;
+    /* background-color: blue; */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1.3);
+}
+.grid-element:hover{
+    transform: scale(1.1);
+    transition: 1s;
+    border-radius: 30px;
+}
+
+.Macbook {
+    color: black;
+    font-size: 35px;
+    text-align: center;
+}
+
+.p-Macbook {
+    color: black;
+    font-size: 40px;
+    text-align: center;
+}
+
+.p-Price {
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+
+.Product-Name {
+    color: black;
+    font-size: 35px;
+    text-align: center;
+}
+
+
+.macbook-samsung {
+    color: black;
+    font-size: 35px;
+    text-align: center;
+}
+
+.price {
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+
+.Product-Name {
+    color: black;
+    font-size: 35px;
+    text-align: center;
+}
+
+.iphone {
+    color: black;
+    font-size: 40px;
+    text-align: center;
+}
+
+.price {
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+
+.Product-Name {
+    color: black;
+    font-size: 35px;
+    text-align: center;
+}
+
+.samsung {
+    color: black;
+    font-size: 40px;
+    text-align: center;
+}
+
+.price {
+    color: black;
+    font-size: 30px;
+    text-align: center;
+}
+
+.shoes {
+    color: black;
+    font-size: 40px;
+    text-align: center;
+}
+
+.btn-cart {
+    margin-left: 80px;
+}
+
+.watch {
+    color: black;
+    font-size: 40px;
+    text-align: center;
+}
+
+.btn-cart:hover {
+    background-color: red;
+    color: cyan;
+    transform: scale(1.3);
+    transition: 1.5s;
+}
+
+.images {
+    margin-left: 80px;
+}
+.bx-left-arrow-alt{
+    font-size: 35px;
+}

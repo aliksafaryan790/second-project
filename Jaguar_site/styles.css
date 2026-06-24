@@ -1,0 +1,26 @@
+body {
+    background-color: rgb(51, 51, 179);
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.content {
+    background-color: aliceblue;
+    height: 600px;
+    width: 1000px;
+    border-radius: 10px;
+    border: 2px solid black;
+    font-size: x-large;
+    padding: 20px;
+
+
+
+}
+
+.element {
+    width: 150px;
+    border-radius: 25px;
+    height: 50px;
+    background-color: rgb(65, 177, 177);
+}

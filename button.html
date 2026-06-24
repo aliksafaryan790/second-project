@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button</title>
+    <style>
+        .open_btn {
+            height: 55px;
+            width: 100px;
+            background-color: chartreuse;
+            color: rgb(21, 142, 190);
+            border-radius: 15px;
+        }
+
+        .open_btn:hover {
+            background-color: blue;
+            color: rgb(182, 17, 17);
+            transform: translate(10px, -15px);
+            transition: 2.5s;
+
+        }
+
+        .close_btn {
+            height: 60px;
+            width: 130px;
+            background-color: chocolate;
+            color: darkgreen;
+            border-radius: 20px;
+        }
+
+        .close_btn:active {
+            background-color: cornflowerblue;
+            color: rgb(118, 8, 221);
+            transform: rotate(299deg);
+            cursor: progress;
+            transition: 4.5s;
+
+        }
+
+        .next_btn {
+            height: 65px;
+            width: 110px;
+            background-color: aqua;
+            color: indigo;
+            border-radius: 10px;
+        }
+
+        .next_btn:focus {
+
+            background-color: darkgoldenrod;
+            color: chartreuse;
+            transform: skew(10deg);
+            cursor: pointer;
+            transition: 2s;
+
+        }
+
+        .text:hover::first-line {
+            color: rgb(229, 233, 11);
+            transition: 3s;
+            transform: translate(10px, 20px)
+        }
+
+        .text1:hover:after {
+            content: " Messi ";
+
+        }
+
+        .text2:hover:before {
+            content: " Goodbye ";
+        }
+    </style>
+</head>
+
+<body>
+    <button class="open_btn">Open</button>
+    <button class="close_btn">Close</button>
+    <button class="next_btn">Next</button>
+    <p class="text">Lorem, ipsums dolor sit amet consectetur adipisicing elit. Labore, illo tempore voluptas quasi fugit,
+        deleniti
+        eaque sunt sequi quae odio deserunt animi veritatis ea, distinctio tempora mollitia quisquam quod suscipit.</p>
+    <p class="text1">Hello</p>
+    <p class="text2">Ronaldo</p>
+
+
+</body>
+
+</html>

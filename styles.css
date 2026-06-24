@@ -1,0 +1,31 @@
+.content {
+    background-color: rgb(189, 147, 86);
+    height: 100px;
+    width: 100%;
+    font-size: 50px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border: 7px solid black;
+   
+}
+.p-1{ font-family: "Monsieur La Doulaise", cursive;
+    font-weight: 400;
+    font-style: normal;}
+
+.content1 {
+
+    background-color: rgb(0, 255, 255);
+    height: 600px;
+    margin-top: 30px;
+    flex-direction: row;
+    display: flex;
+    justify-content: space-around;
+}
+
+.element {
+    margin: 50px;
+    height: 200px;
+    width: 200px;
+}
+

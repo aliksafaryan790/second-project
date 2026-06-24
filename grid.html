@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(3,100px);
+            /* border: 2px solid black; */
+            gap: 8px;
+            display: grid;
+            justify-content: center;
+            
+
+
+        }
+
+        .box {
+            height: 100px;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            color: white;
+            font-size: 30px;
+            background-color: cadetblue;
+        }
+        .box1:hover{
+            transform: scale(1.3);
+            background-color: rgb(255, 0, 0);
+            
+            transition: 1.2s;
+        }
+        .box2:hover{
+            transform: skew(20deg);
+            transition: 1.4s;
+            background-color: rgb(3, 38, 239);
+            transform: scale(0.8);
+        }
+        .box3:hover{
+            transform: rotate(90deg);
+            background-color: orange;
+            transition: 1.3s;
+           
+        }
+        .box4:hover{
+            transform: translate(50px,20px);
+            transition: 1.1s;
+            background-color: rgb(165, 165, 36);
+        }
+        .box5:hover{
+            background-color: aqua;
+            transition: 2s;
+           transform: rotate(369deg);
+
+        }
+        .box6:hover{
+            background-color: rgb(148, 160, 182);
+            transform: translate(10px,30px);
+            transition: 1.3s;
+        }
+        .box7:hover{
+            background-color: darksalmon;
+            transform: rotate(180deg);
+            transition: 1.1s;
+        }
+        .box8:hover{
+            background-color: indianred;
+            transform: scale(0.2);
+            transition: 1.3s;
+        }
+        .box9:hover{
+            background-color: hotpink;
+            transform: translate(30px,20px);
+            transition: 1.2s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+        <div class="box box5">5</div>
+        <div class="box box6">6</div>
+        <div class="box box7">7</div>
+        <div class="box box8">8</div>
+        <div class="box box9">9</div>
+
+
+
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>video file</title>
+    <style>
+        .videoClass {
+            position: relative;
+            height: 100%;
+            overflow: hidden;
+
+        }
+
+        .videoClass video {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .videoClass h1 {
+            position: relative;
+            color: rgb(0, 0, 0);
+            font-size: 100px;
+            text-align: center;
+            margin-top: 40vh;
+        }
+
+        .videoClass h2 {
+            position: relative;
+            color: rgb(0, 0, 0);
+            font-size: 100px;
+            text-align: center;
+            margin-top: 40vh;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="videoClass">
+        <video class="video" type="video/mp4" src="video.mp4" autoplay muted loop poster="images/spain.png" width="100%"
+            content>
+            <source src="video.mp4">
+        </video>
+        <h1>Իմ վիդեոն շատ լավն է արի նայելու</h1>
+        <h2>Բարև</h2>
+    </div>
+</body>
+
+</html>
